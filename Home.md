@@ -58,9 +58,9 @@ Maria logs the number of hours she volunteered after completing a shift.
 
 Related Requirements:
 - [#1](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/1)
-- [#8](../../issues/8)
-- [#9](../../issues/9)
-- [#11](../../issues/11)
+- [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
+- [#9](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/9)
+- [#11](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/11)
 
 ---
 
@@ -68,9 +68,9 @@ Related Requirements:
 Maria views her total volunteer hours by month or year.
 
 Related Requirements:
-- [#2](../../issues/2)
-- [#8](../../issues/8)
-- [#9](../../issues/9)
+- [#2](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/2)
+- [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
+- [#9](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/9)
 
 ---
 
@@ -78,9 +78,9 @@ Related Requirements:
 Maria records measurable outcomes such as trees planted or families helped.
 
 Related Requirements:
-- [#4](../../issues/4)
-- [#5](../../issues/5)
-- [#8](../../issues/8)
+- [#4](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/4)
+- [#5](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/5)
+- [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
 
 ---
 
@@ -88,9 +88,9 @@ Related Requirements:
 Maria adds upcoming volunteer events and checks for schedule conflicts.
 
 Related Requirements:
-- [#6](../../issues/6)
-- [#7](../../issues/7)
-- [#8](../../issues/8)
+- [#6](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/6)
+- [#7](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/7)
+- [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
 
 ---
 
@@ -98,7 +98,5 @@ Related Requirements:
 Maria views a list of organizations she has volunteered with.
 
 Related Requirements:
-- [#3](../../issues/3)
-- [#8](../../issues/8)
-- #3
-- #8
+- [#3](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/3)
+- [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
