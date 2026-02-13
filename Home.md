@@ -57,7 +57,7 @@ The system should:
 Maria logs the number of hours she volunteered after completing a shift.
 
 Related Requirements:
-- [#1](../../issues/1)
+- [#1](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/1)
 - [#8](../../issues/8)
 - [#9](../../issues/9)
 - [#11](../../issues/11)
