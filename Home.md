@@ -57,7 +57,10 @@ The system should:
 Maria logs the number of hours she volunteered after completing a shift.
 
 Related Requirements:
-(To be linked after creating issues)
+- #1
+- #8
+- #9
+- #11
 
 ---
 
@@ -65,7 +68,9 @@ Related Requirements:
 Maria views her total volunteer hours by month or year.
 
 Related Requirements:
-(To be linked after creating issues)
+- #2
+- #8
+- #9
 
 ---
 
@@ -73,7 +78,9 @@ Related Requirements:
 Maria records measurable outcomes such as trees planted or families helped.
 
 Related Requirements:
-(To be linked after creating issues)
+- #4
+- #5
+- #8
 
 ---
 
@@ -81,7 +88,9 @@ Related Requirements:
 Maria adds upcoming volunteer events and checks for schedule conflicts.
 
 Related Requirements:
-(To be linked after creating issues)
+- #6
+- #7
+- #8
 
 ---
 
@@ -89,4 +98,5 @@ Related Requirements:
 Maria views a list of organizations she has volunteered with.
 
 Related Requirements:
-(To be linked after creating issues)
+- #3
+- #8
