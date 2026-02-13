@@ -53,7 +53,7 @@ The system should:
 
 ## Use Cases
 
-### UC-1: Log Volunteer Hours
+### Use Case-1: Log Volunteer Hours
 Maria logs the number of hours she volunteered after completing a shift.
 
 Related Requirements:
@@ -64,7 +64,7 @@ Related Requirements:
 
 ---
 
-### UC-2: View Total Volunteer Hours
+### Use Case-2: View Total Volunteer Hours
 Maria views her total volunteer hours by month or year.
 
 Related Requirements:
@@ -74,7 +74,7 @@ Related Requirements:
 
 ---
 
-### UC-3: Track Volunteer Impact
+### Use Case-3: Track Volunteer Impact
 Maria records measurable outcomes such as trees planted or families helped.
 
 Related Requirements:
@@ -84,7 +84,7 @@ Related Requirements:
 
 ---
 
-### UC-4: Manage Volunteer Events
+### Use Case-4: Manage Volunteer Events
 Maria adds upcoming volunteer events and checks for schedule conflicts.
 
 Related Requirements:
@@ -94,7 +94,7 @@ Related Requirements:
 
 ---
 
-### UC-5: View Organization History
+### Use Case-5: View Organization History
 Maria views a list of organizations she has volunteered with.
 
 Related Requirements:
