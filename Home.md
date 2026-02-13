@@ -68,9 +68,9 @@ Related Requirements:
 Maria views her total volunteer hours by month or year.
 
 Related Requirements:
-- #2
-- #8
-- #9
+- [#2](../../issues/2)
+- [#8](../../issues/8)
+- [#9](../../issues/9)
 
 ---
 
@@ -78,9 +78,9 @@ Related Requirements:
 Maria records measurable outcomes such as trees planted or families helped.
 
 Related Requirements:
-- #4
-- #5
-- #8
+- [#4](../../issues/4)
+- [#5](../../issues/5)
+- [#8](../../issues/8)
 
 ---
 
@@ -88,9 +88,9 @@ Related Requirements:
 Maria adds upcoming volunteer events and checks for schedule conflicts.
 
 Related Requirements:
-- #6
-- #7
-- #8
+- [#6](../../issues/6)
+- [#7](../../issues/7)
+- [#8](../../issues/8)
 
 ---
 
@@ -98,5 +98,7 @@ Related Requirements:
 Maria views a list of organizations she has volunteered with.
 
 Related Requirements:
+- [#3](../../issues/3)
+- [#8](../../issues/8)
 - #3
 - #8
