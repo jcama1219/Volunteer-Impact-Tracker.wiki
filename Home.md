@@ -163,3 +163,10 @@ This prototype represents a high-level console-based interface for the Volunteer
 
 Below is a simple console UI prototype showing the main menu and the screens that support each use case.
 
+
+
+
+<img width="3095" height="1604" alt="668_ Volunteer Impact Tracker" src="https://github.com/user-attachments/assets/2ce2a2d0-b21c-4776-aa07-956b14603a64" />
+
+
+All screens return to the Main Menu using the [Back] option.
