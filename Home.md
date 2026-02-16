@@ -103,51 +103,47 @@ Related Requirements:
 - [#3](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/3)
 - [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
 
-Prioritization
+## Prioritization
 
-The prioritization of use cases and requirements is based on core system functionality and logical dependency between features. Foundational features that enable other functionality are given higher priority.
+The prioritization of use cases and requirements is based on core system functionality and logical dependency between features. Features that enable the system’s main purpose—tracking volunteer hours and impact—are given higher priority.
 
-High Priority
+### High Priority
 
-1. Use Case-1 – Log Volunteer Hours
-Related Functional Requirements: #1, #13
-Logging volunteer hours is the core purpose of the system. Without the ability to record and edit volunteer hours, the rest of the system has no meaningful data to operate on.
+1. **Use Case 1 – Log Volunteer Hours**  
+   Related Requirements: #1, #13, #14  
+   Logging volunteer hours is the foundation of the system. Editing and filtering hours support accurate tracking and reporting.
 
-2. Use Case-2 – View Total Volunteer Hours
-Related Functional Requirements: #2, #14
-Viewing totals depends directly on logged data and is essential for users to see their progress over time.
+2. **Use Case 2 – View Total Volunteer Hours**  
+   Related Requirements: #2, #14  
+   Viewing totals depends on logged data and is essential for users to monitor progress over time.
 
-3. Use Case-3 – Track Volunteer Impact
-Related Functional Requirements: #4, #15
-Recording measurable impact is central to the system’s goal of tracking outcomes, not just hours.
+3. **Use Case 3 – Track Volunteer Impact**  
+   Related Requirements: #4, #5, #15  
+   Recording measurable outcomes is central to the system’s purpose of tracking real-world impact beyond just hours.
 
-4. Non-Functional Requirement1 – Usability (#8)
-The system must be simple and intuitive to encourage continued use.
+4. **Non-Functional Requirement – Usability (#8)**  
+   The system must remain simple and intuitive so users consistently use it.
 
-5. Non-Functional Requirement2 – Data Persistence (#9)
-Volunteer data must be reliably saved and retrieved; otherwise, the system loses value.
+5. **Non-Functional Requirement – Data Persistence (#9)**  
+   Volunteer data must be reliably stored and retrieved; otherwise the system loses its core value.
 
-6. Non-Functional Requirement4 – Security (#11)
-User data must be protected to ensure privacy and integrity.
+6. **Non-Functional Requirement – Security (#11)**  
+   User data must be protected to ensure privacy and integrity.
 
-Medium Priority
+---
 
-7. Use Case-4 – Manage Volunteer Events
-Related Functional Requirements: #6, #7
-Event management enhances organization and prevents scheduling conflicts but depends on the core logging functionality.
+### Medium Priority
 
-8. Use Case-5 – View Organization History
-Related Functional Requirements: #3
-This feature supports organization and reflection but is not required for the core logging functionality.
+7. **Use Case 4 – Manage Volunteer Events**  
+   Related Requirements: #6, #7  
+   Event management enhances organization and prevents scheduling conflicts but depends on core logging functionality.
 
-9. Functional Requirement5 - View Impact Summary (#5)
-Provides useful insights but depends on impact data being recorded first.
+8. **Use Case 5 – View Organization History**  
+   Related Requirements: #3  
+   This feature supports organization and reflection but is not required for core tracking.
 
-10. Functional Requirement9 – Filter Volunteer Hours by Date Range (#14)
-Improves reporting flexibility but builds on existing hour data.
+9. **Non-Functional Requirement – Performance (#10)**  
+   The system should respond efficiently, but performance tuning is secondary to core functionality.
 
-11. Non-Functional Requirement3 – Performance (#10)
-System should respond efficiently, but performance tuning is secondary to core functionality.
-
-12. Non-Functional Requirement5 – Availability (#12)
-Important for reliability, but not as critical as persistence and security.
+10. **Non-Functional Requirement – Availability (#12)**  
+    Important for reliability, but not as critical as persistence and security.
