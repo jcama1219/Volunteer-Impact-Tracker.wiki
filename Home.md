@@ -159,5 +159,7 @@ The following constraints apply to the Volunteer Impact Tracker system:
 
 ## Prototype
 
+This prototype represents a high-level console-based interface for the Volunteer Impact Tracker. Each screen corresponds to one primary use case and demonstrates how a user navigates through logging hours, tracking impact, managing events, and viewing summaries. The design reflects the system’s functional requirements and overall workflow.
+
 Below is a simple console UI prototype showing the main menu and the screens that support each use case.
 
