@@ -103,11 +103,11 @@ Related Requirements:
 - [#3](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/3)
 - [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
 
-##Prioritization
+## Prioritization
 
 The prioritization of use cases and requirements is based on core system functionality and logical dependency between features. Foundational features that enable other functionality are given higher priority.
 
-###High Priority
+### High Priority
 
 1. Use Case-1 – Log Volunteer Hours
 Related Functional Requirements: #1, #13
@@ -130,7 +130,7 @@ Volunteer data must be reliably saved and retrieved; otherwise, the system loses
 6. Non-Functional Requirement4 – Security (#11)
 User data must be protected to ensure privacy and integrity.
 
-###Medium Priority
+### Medium Priority
 
 7. Use Case-4 – Manage Volunteer Events
 Related Functional Requirements: #6, #7
