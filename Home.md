@@ -39,9 +39,9 @@ Back home, Maria tries to list all the organizationsshe’svolunteered for recen
 
 ## Business Requirements
 
-The goal of this system is to help volunteers like Maria track their volunteer hours, organizations, events, and measurable impact in a simple and organized way.
+The goal of this system is to help volunteers like Maria track their volunteer hours, organizations, events, and measurable impact in a simple and organized way. The system shall provide volunteers with a simple console-based tool to log hours, track measurable impact, manage events, and view summaries so they can stay organized and motivated.
 
-The system should:
+Simple list of what the system should do:
 - Allow users to log volunteer hours
 - Allow users to manage volunteer organizations
 - Allow users to record impact metrics (trees planted, families helped, etc.)
