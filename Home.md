@@ -59,8 +59,8 @@ Maria logs the number of hours she volunteered after completing a shift.
 Related Requirements:
 - [#1](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/1)
 - [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
-- [#9](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/9)
-- [#11](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/11)
+- [#13](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/13)
+- [#14](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/14)
 
 ---
 
@@ -70,7 +70,7 @@ Maria views her total volunteer hours by month or year.
 Related Requirements:
 - [#2](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/2)
 - [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
-- [#9](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/9)
+- [#14](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/14)
 
 ---
 
@@ -81,6 +81,8 @@ Related Requirements:
 - [#4](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/4)
 - [#5](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/5)
 - [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
+- [#15](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/15)
+
 
 ---
 
@@ -100,3 +102,52 @@ Maria views a list of organizations she has volunteered with.
 Related Requirements:
 - [#3](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/3)
 - [#8](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/8)
+
+##Prioritization
+
+The prioritization of use cases and requirements is based on core system functionality and logical dependency between features. Foundational features that enable other functionality are given higher priority.
+
+###High Priority
+
+1. Use Case-1 – Log Volunteer Hours
+Related Functional Requirements: #1, #13
+Logging volunteer hours is the core purpose of the system. Without the ability to record and edit volunteer hours, the rest of the system has no meaningful data to operate on.
+
+2. Use Case-2 – View Total Volunteer Hours
+Related Functional Requirements: #2, #14
+Viewing totals depends directly on logged data and is essential for users to see their progress over time.
+
+3. Use Case-3 – Track Volunteer Impact
+Related Functional Requirements: #4, #15
+Recording measurable impact is central to the system’s goal of tracking outcomes, not just hours.
+
+4. Non-Functional Requirement1 – Usability (#8)
+The system must be simple and intuitive to encourage continued use.
+
+5. Non-Functional Requirement2 – Data Persistence (#9)
+Volunteer data must be reliably saved and retrieved; otherwise, the system loses value.
+
+6. Non-Functional Requirement4 – Security (#11)
+User data must be protected to ensure privacy and integrity.
+
+###Medium Priority
+
+7. Use Case-4 – Manage Volunteer Events
+Related Functional Requirements: #6, #7
+Event management enhances organization and prevents scheduling conflicts but depends on the core logging functionality.
+
+8. Use Case-5 – View Organization History
+Related Functional Requirements: #3
+This feature supports organization and reflection but is not required for the core logging functionality.
+
+9. Functional Requirement5 - View Impact Summary (#5)
+Provides useful insights but depends on impact data being recorded first.
+
+10. Functional Requirement14 – Filter Volunteer Hours by Date Range (#14)
+Improves reporting flexibility but builds on existing hour data.
+
+11. Non-Functional Requirement3 – Performance (#10)
+System should respond efficiently, but performance tuning is secondary to core functionality.
+
+12. Non-Functional Requirement5 – Availability (#12)
+Important for reliability, but not as critical as persistence and security.
