@@ -147,3 +147,17 @@ The prioritization of use cases and requirements is based on core system functio
 
 10. **Non-Functional Requirement – Availability (#12)**  
     Important for reliability, but not as critical as persistence and security.
+
+## Constraints
+
+The following constraints apply to the Volunteer Impact Tracker system:
+
+1. The user interface will be console-based.
+2. The system must be developed using the latest version of .NET.
+3. The system will run as a standalone local application without requiring external services.
+4. Data will be stored locally using file-based persistence.
+
+## Prototype
+
+Below is a simple console UI prototype showing the main menu and the screens that support each use case.
+
