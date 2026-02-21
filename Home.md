@@ -170,3 +170,21 @@ Below is a simple console UI prototype showing the main menu and the screens tha
 
 
 All screens return to the Main Menu using the [Back] option.
+
+## Design Documentation
+
+This section contains the design artifacts for the Volunteer Impact Tracker system.
+
+The system is a console-based volunteer management tool that allows users to:
+- Log volunteer hours
+- Track measurable impact
+- Manage volunteer events
+- Detect scheduling conflicts
+- View organization history
+
+The following design artifacts are included:
+
+- [Domain Model](Domain-Model)
+- [Activity Diagrams](Activity-Diagrams)
+- [UI Design](UI-Design)
+- [Architecture](Architecture)
