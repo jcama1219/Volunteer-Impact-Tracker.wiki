@@ -9,7 +9,7 @@
 
 ### Use Case-3: Track Volunteer Impact
 
-![Use Case 3-Page-1](https://github.com/user-attachments/assets/70639f20-9038-444a-909d-680a79d74334)
+![Use Case 3-Page-2](https://github.com/user-attachments/assets/9418f14f-4ee4-4f84-9619-5c9d4e82c253)
 
 
 ### Use Case-4: Manage Volunteer Events
