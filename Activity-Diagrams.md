@@ -4,6 +4,8 @@
 
 ### Use Case-2: View Total Volunteer Hours
 
+![Use Case 2](https://github.com/user-attachments/assets/f15f1865-5b79-47dd-b63f-2bb32efab7c2)
+
 
 ### Use Case-3: Track Volunteer Impact
 
