@@ -75,7 +75,7 @@ Related Requirements:
 ---
 
 ### Use Case-3: Track Volunteer Impact
-Maria records measurable outcomes such as trees planted or families helped.
+Maria records and monitors measurable outcomes such as trees planted or families helped.
 
 Related Requirements:
 - [#4](https://github.com/jcama1219/Volunteer-Impact-Tracker/issues/4)
