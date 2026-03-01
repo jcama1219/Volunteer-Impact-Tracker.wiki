@@ -5,7 +5,7 @@ Requirements
 Steps to Run Locally 
 1. Clone the repository: git clone https://github.com/yourusername/Volunteer-Impact-Tracker.git
 2. Navigate into the project folder: cd Volunteer-Impact-Tracker/VolunteerImpactTracker
-3. Run the application: botnet run 
+3. Run the application: dotnet run 
 
 Expected Output
 
