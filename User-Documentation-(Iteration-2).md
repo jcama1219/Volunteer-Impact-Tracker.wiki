@@ -1,6 +1,3 @@
-Volunteer Impact Tracker – Iteration 2 Documentation
-
-User Documentation (Iteration 2)
 
 **Overview:**
 The Volunteer Impact Tracker allows users to track volunteer hours, manage events, and measure impact.
