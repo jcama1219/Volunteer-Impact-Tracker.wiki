@@ -1,31 +1,28 @@
-**Architecture Overview:**
+**Requirements**
+- .NET SDK (version 6 or later)
+- Git installed
 
-The application follows a modular layered architecture separating concerns across models, data access, services, and presentation.
+Steps to Run Application
+1. Clone the repository:
+git clone https://github.com/jcama1219/Volunteer-Impact-Tracker.git
 
-**Layers**
-1. Models
-- VolunteerEvent
-- VolunteerHourEntry
-- ImpactRecord
+2. Navigate to project folder:
+cd Volunteer-Impact-Tracker/VolunteerImpactTracker
 
-2. Data Layer
-- Repository.cs
-Handles file-based storage and retrieval.
+3. Run the application:
+dotnet run
 
-3. Services Layer
-- VolunteerService: manages hours, totals, and organization history
-- EventService: handles event scheduling and conflict detection
-- ImpactService: manages volunteer impact tracking
+**Running Tests**
+cd /workspaces/Volunteer-Impact-Tracker
+dotnet test VolunteerImpactTrackerSolution.slnx
 
-4. Presentation Layer
-- Program.cs
-Console-based UI for user interaction
-
-**Testing Strategy**
-- Uses xUnit testing framework
-- Includes:
-  - VolunteerServiceTests
-  - EventServiceTests
-  - ImpactServiceTests
-- Uses FakeRepository to isolate logic and avoid file dependencies
-- Ensures repeatable and reliable tests
+**Expected Output**
+==== Volunteer Impact Tracker ====
+1. Log Volunteer Hours
+2. View Total Volunteer Hours
+3. Add Volunteer Event
+4. Record Volunteer Impact
+5. View Organization History
+6. View Hours by Date Range
+7. View Upcoming Events
+0. Exit
